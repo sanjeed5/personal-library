@@ -769,7 +769,7 @@
     "publisher": "Portfolio",
     "format": "Hardcover",
     "shelves": [
-      "currently-reading"
+      "paused"
     ],
     "mediaType": "book",
     "status": "paused",
@@ -2788,7 +2788,7 @@
     "publisher": "Collins",
     "format": "Hardcover",
     "shelves": [
-      "currently-reading"
+      "paused"
     ],
     "mediaType": "book",
     "status": "paused",
@@ -4888,7 +4888,7 @@
     "publisher": "Createspace",
     "format": "Kindle Edition",
     "shelves": [
-      "currently-reading"
+      "paused"
     ],
     "mediaType": "book",
     "status": "paused",
@@ -5908,7 +5908,7 @@
     "publisher": "Scribner",
     "format": "Hardcover",
     "shelves": [
-      "currently-reading"
+      "paused"
     ],
     "mediaType": "book",
     "status": "paused",
@@ -6241,7 +6241,7 @@
     "publisher": "Farrar, Straus and Giroux",
     "format": "Hardcover",
     "shelves": [
-      "currently-reading"
+      "paused"
     ],
     "mediaType": "book",
     "status": "paused",
