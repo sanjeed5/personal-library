@@ -772,7 +772,7 @@
       "currently-reading"
     ],
     "mediaType": "book",
-    "status": "currently-reading",
+    "status": "paused",
     "pages": 304,
     "publishedYear": 2024,
     "dateAdded": "2025-01-02",
@@ -2791,7 +2791,7 @@
       "currently-reading"
     ],
     "mediaType": "book",
-    "status": "currently-reading",
+    "status": "paused",
     "pages": 277,
     "publishedYear": 2016,
     "dateAdded": "2021-03-03",
@@ -4891,7 +4891,7 @@
       "currently-reading"
     ],
     "mediaType": "book",
-    "status": "currently-reading",
+    "status": "paused",
     "pages": 193,
     "publishedYear": 2013,
     "dateAdded": "2020-09-11",
@@ -5911,7 +5911,7 @@
       "currently-reading"
     ],
     "mediaType": "book",
-    "status": "currently-reading",
+    "status": "paused",
     "pages": 368,
     "publishedYear": 2017,
     "dateAdded": "2020-06-03",
@@ -6244,7 +6244,7 @@
       "currently-reading"
     ],
     "mediaType": "book",
-    "status": "currently-reading",
+    "status": "paused",
     "pages": 499,
     "publishedYear": 2011,
     "dateAdded": "2017-11-28",
